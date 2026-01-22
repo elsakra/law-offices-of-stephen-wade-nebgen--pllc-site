@@ -1,0 +1,88 @@
+{
+  "company": {
+    "name": "Law Offices of Stephen Wade Nebgen, PLLC",
+    "tagline": "Arizona Entertainment Law",
+    "description": "Arizona Entertainment Law Firm specializing in copyright, trademark and other legal aspects of the Entertainment Industry. The entertainment industry is one of the most intricate and nuanced businesses in the world. Whether an experienced professional or a new artist just entering show business, it is imperative to have an experienced Entertainment Law attorney to help you with Copyright Law and other Intellectual Property issues of the industry.",
+    "phone": "(480) 215-6305",
+    "email": "snebgen@azentertainmentlaw.com",
+    "address": "3370 North Hayden Road Suite 123-565, Scottsdale, Arizona 85251 United States",
+    "hours": "09:00 am – 05:00 pm"
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769107883/auto-site-builder/Law%20Offices%20of%20Stephen%20Wade%20Nebgen%2C%20PLLC/image_0.jpg",
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Arizona Entertainment Law",
+    "subheadline": "The entertainment industry is one of the most intricate and nuanced businesses in the world. Don't let yourself get buried in details. Contact an experienced Arizona Entertainment Law attorney.",
+    "cta": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://res.cloudinary.com/dil14r8je/image/upload/v1769107884/auto-site-builder/Law%20Offices%20of%20Stephen%20Wade%20Nebgen%2C%20PLLC/image_8.jpg",
+    "imageOpacity": 80
+  },
+  "sections": {
+    "about": {
+      "headline": "About Stephen Wade Nebgen, Esq.",
+      "content": "Mr. Nebgen has over forty (40) years in the entertainment industry, first as a producer and then becoming an attorney with a specialty in entertainment law. His clients include film, television, and theatre companies, musicians, actors, and artists. He counsels clients regarding business formation, intellectual property matters in copyright and trademarks, contract negotiations and other corporate matters. As a producer, among other credits, Mr. Nebgen was the General Manager at The Lambs Theatre located at 44th Street and Broadway, in New York City. Mr. Nebgen also produced such prominent Off-Broadway plays as the 20th Anniversary Revival of \"Fortune and Men's Eyes\" and \"Bert See's The Light\", which featured Jack Black in his New York theatre debut.",
+      "image": "https://res.cloudinary.com/dil14r8je/image/upload/v1769107883/auto-site-builder/Law%20Offices%20of%20Stephen%20Wade%20Nebgen%2C%20PLLC/image_3.jpg",
+      "values": [
+        {
+          "title": "Excellence in Entertainment Law",
+          "description": "Recognized for Excellence in Entertainment Law by the Lawyers of Distinction for 2024"
+        },
+        {
+          "title": "40+ Years Experience",
+          "description": "Over four decades in the entertainment industry as both producer and attorney"
+        },
+        {
+          "title": "Comprehensive Legal Services",
+          "description": "Specializing in copyright, trademark, business formation, and contract negotiations"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorney"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "Home",
+        "href": "/contact"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      }
+    ],
+    "ctaButton": {
+      "label": "Contact Us",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Law Offices of Stephen Wade Nebgen, PLLC. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "Arizona Entertainment Law - Law Offices of Stephen Wade Nebgen, PLLC",
+    "description": "Arizona Entertainment Law Firm specializing in copyright, trademark and other legal aspects of the Entertainment Industry."
+  },
+  "theme": "dark",
+  "vibe": "corporate"
+}
